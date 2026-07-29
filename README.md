@@ -89,7 +89,7 @@ Done.
 # 💻 Clone this project
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/girlfriend-birthday-website.git
+git clone https://github.com/hasanmainul83/girlfriend-birthday-website.git
 ```
 
 Go inside
