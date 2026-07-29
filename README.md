@@ -211,6 +211,6 @@ It really helps.
 
 ---
 
-Made with ☕, HTML, CSS, JavaScript and approximately...
+Made with ☕, HTML, CSS, JavaScript & approximately...
 
 > **"Bro... bas ek last change."** 😂❤️
