@@ -1,383 +1,216 @@
 # 🎂 Girlfriend Birthday Website
 
-A small interactive birthday website made with ❤️ using only **HTML, CSS & JavaScript**.
+A small interactive birthday website made with ❤️ using only HTML, CSS & JavaScript.
 
 No frameworks.
 No build tools.
 No npm.
+
 Just open and enjoy.
 
 ---
 
-## 🎁 What's inside?
+## 🌐 Live Demo
+
+👉 https://hasanmainul83.github.io/girlfriend-birthday-website/
+
+---
+
+## ✨ Features
 
 - 🎥 Intro video
 - 😂 Funny access denied scene
 - 📜 Shayari video
-- 🤔 "Pehchana?" question
+- 🤔 Interactive question
 - 🖐️ Hand photo section
-- 💌 Love letter page
-- 🎬 Another surprise video
+- 💌 Birthday letter
+- 🎬 Surprise video
 - 🎉 Birthday celebration
-- 🎈 Balloons
-- 🎊 Confetti
-- 🎂 Cake
+- 🎈 Balloons & Confetti
 - 🔊 Celebration audio
 - 🔒 Countdown lock system
 
 ---
 
-# 🤔 Is this only for a girlfriend?
+## ❤️ Can I use this for someone else?
 
-Nope 😂
+Of course 😂
 
-Use it for anyone.
+This template is not limited to a girlfriend.
+
+Use it for:
 
 - ❤️ Girlfriend
-- 💛 Boyfriend
-- 👩 Female Best Friend
-- 👦 Male Best Friend
-- 👩 Sister
-- 👨 Brother
+- 💙 Boyfriend
+- 👩 Best Friend
+- 👨 Best Friend
 - 👨‍👩‍👧 Family
-- 😎 Even your annoying best friend.
+- 🎉 Anyone special
 
-Just change the text according to your story.
-
-That's literally it.
+Simply replace the text, videos, images and audio according to your story.
 
 ---
 
-# 🚀 Run the project
+## 🚀 Getting Started
 
-### Option 1 (Easy)
-
-Just double click
-
-```
-index.html
-```
-
-Done.
-
----
-
-### Option 2 (VS Code)
-
-Install Live Server
-
-Right Click
-
-```
-Open with Live Server
-```
-
----
-
-### Option 3 (GitHub Pages)
-
-Upload all files.
-
-Enable GitHub Pages.
-
-Open the generated URL.
-
-Done.
-
----
-
-# 💻 Clone this project
+Clone the repository:
 
 ```bash
 git clone https://github.com/hasanmainul83/girlfriend-birthday-website.git
-```
 
-Go inside
-
-```bash
 cd girlfriend-birthday-website
 ```
 
-Open
-
-```bash
-index.html
-```
-
-That's all.
-
-No installation.
-
-No dependencies.
-
-No headache.
-
----
-
-# 📁 Files
+Now simply open:
 
 ```
 index.html
-
-First-video-Birthday.mp4
-
-second-video-Birthday.mp4
-
-Third-video-birthday.mp4
-
-Hand-photo-birthday.jpeg
-
-4th-audio-for-last-section.mp3
 ```
-
-Don't rename them unless you also update the file names inside `index.html`.
-
----
-
-# 🖼 Change the Hand Photo
-
-Replace
-
-```
-Hand-photo-birthday.jpeg
-```
-
-with your own image.
-
-Keep the same filename.
-
-Done.
-
----
-
-# 🎥 Change Videos
-
-Replace
-
-```
-First-video-Birthday.mp4
-```
-
-```
-second-video-Birthday.mp4
-```
-
-```
-Third-video-birthday.mp4
-```
-
-with your own videos.
-
-Again...
-
-Keep the same filenames.
-
-Easy 😎
-
----
-
-# 🔊 Change Final Celebration Audio
-
-Replace
-
-```
-4th-audio-for-last-section.mp3
-```
-
-with your own audio.
-
-Keep the filename.
 
 That's it.
 
+No installation.
+No npm.
+No frameworks.
+
 ---
 
-# 💌 Change the Letter
+## 📁 Replace Your Files
 
-Open
+Replace these files with your own.
+
+⚠️ Keep the **same filenames**, otherwise the website won't find them.
+
+```
+First-video-Birthday.mp4
+
+second-video-Birthday.mp4
+
+Third-video-birthday.mp4
+
+Hand-photo-birthday.jpeg
+
+4th-audio-for-last-section.mp3
+```
+
+---
+
+## ✍️ Customize The Website
+
+Open:
 
 ```
 index.html
 ```
 
-Search
+Search and edit whatever you want.
 
-```
-Happy Birthday, Dear.
-```
+Examples:
 
-Replace the text with your own.
+- 💌 Birthday Letter
+- 📜 Shayari
+- 😂 Funny Messages
+- ❓ Questions
+- 🎨 Colors (optional)
 
-Done ❤️
-
----
-
-# ✍️ Change Shayari
-
-Search
-
-```
-Shayari
-```
-
-or simply replace the Shayari video with your own.
+Almost everything is inside **one file**.
 
 ---
 
-# 😂 Change Funny Messages
+## 🔒 Countdown Lock
 
-Search
+This project includes a built-in countdown lock.
 
-```
-Access Denied
-```
+The website stays locked until your selected date and time.
 
-or
-
-```
-Lagta hai galat insaan website dekh raha hai.
-```
-
-Replace with anything you like.
-
----
-
-# 🔒 Countdown Lock
-
-The website stays locked until the target date.
-
-Search
+Search for:
 
 ```javascript
 const targetDate
 ```
 
-You'll find something like this
+You'll find something like:
 
 ```javascript
 const targetDate = new Date("2026-07-30T00:00:00+05:30").getTime();
 ```
 
-Change the date.
+Replace it with your own date.
 
-Example
+Example:
 
 ```javascript
 const targetDate = new Date("2027-01-01T00:00:00+05:30").getTime();
 ```
 
-Done.
-
 ---
 
-# 🧪 Want to test without waiting?
+## 🧪 Want to Test Without Waiting?
 
 😂 Obviously.
 
-Temporarily set the date to a past date.
+Temporarily change the countdown date to any **past date**.
 
-Example
+Example:
 
 ```javascript
 const targetDate = new Date("2020-01-01T00:00:00+05:30").getTime();
 ```
 
-Website unlocks instantly.
+The website will unlock immediately.
 
-Don't forget to change it back before sharing 😅
-
----
-
-# 🌍 Upload to GitHub Pages
-
-1. Create a repository
-
-2. Upload all files
-
-3. Go to
-
-```
-Settings
-
-↓
-
-Pages
-```
-
-4. Source
-
-```
-Deploy from Branch
-```
-
-5. Branch
-
-```
-main
-```
-
-6. Folder
-
-```
-/root
-```
-
-Save.
-
-Wait a minute.
-
-Your website is live 🎉
+⚠️ Don't forget to change it back before sharing.
 
 ---
 
-# ⚠️ Browser Autoplay
+## ⚠️ Common Issues
 
-Some browsers don't allow autoplay with sound.
+### Videos or audio are not playing?
 
-That's normal.
+Some browsers block autoplay with sound.
 
-Nothing is broken.
+That's a browser restriction, **not a bug**.
 
 ---
 
-# 🤝 Want to customize everything?
+### Images or videos are missing?
 
-Go for it.
+Make sure the filenames exactly match those used inside `index.html`.
 
-Colors.
+---
 
-Fonts.
+### Countdown isn't changing?
 
-Animations.
+Make sure you edited:
 
-Videos.
-
-Text.
-
-Everything is inside a single
-
-```
-index.html
+```javascript
+const targetDate
 ```
 
-Have fun.
+and not some other date.
 
 ---
 
-# 💡 Small Tip
+### GitHub Pages isn't showing the website?
 
-Don't overthink.
+Make sure:
 
-The emotions matter more than the code.
-
----
-
-# ⭐ If this project made someone's day...
-
-Give the repository a ⭐
-
-It helps more people discover it.
+- `index.html` is in the repository root.
+- All media files are uploaded.
+- GitHub Pages is enabled from the **main** branch.
 
 ---
 
-Made with ☕, HTML, CSS, JavaScript and way too many "one last change..." moments. 😂❤️
+## ⭐ Like this project?
+
+If this project helped you or made someone's birthday a little more special,
+
+consider giving it a ⭐.
+
+It really helps.
+
+---
+
+Made with ☕, HTML, CSS, JavaScript and approximately...
+
+> **"Bro... bas ek last change."** 😂❤️
